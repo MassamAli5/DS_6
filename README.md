@@ -72,4 +72,4 @@ All random steps use seed 42. `results/run_info.json` records the environment of
 
 - The main difference was already known from earlier coursework (DS-A2 and the REY project). Only the new checks were planned in advance.
 - Rock labels are inferred from spot numbers. They match Table S1 but still need confirmation from the sample records.
-- Claude (Anthropic) drafted the plan, code and text. See `docs/AI_use_log.md`.
+- Claude (Anthropic) help in code . See `docs/AI_use_log.md`.
