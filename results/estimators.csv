@@ -1,0 +1,8 @@
+estimator,ppm,low,high,rocks,note
+Primary: mean of within-rock differences,179.4,90.5,268.2,13,blocks rock
+"Same position only (core with core, rim with rim)",165.5,60.0,271.0,10,"blocks rock, position"
+Rock fixed effects,186.0,112.3,259.8,26,blocks rock
+Rock fixed effects + position,185.7,108.2,263.3,26,"blocks rock, position"
+∑REY scaled by P2O5,176.1,89.3,263.0,13,removes dilution
+"Layer-adjusted, all spots",189.6,134.4,244.9,26,blocks layer only
+"Pooled spots, no adjustment",197.3,142.2,252.5,26,confounded

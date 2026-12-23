@@ -1,0 +1,8 @@
+check,value,note
+Spots in Table S2,103.0,expected 103
+Spot labels are only the four known phases,4.0,expected 4
+Largest gap between ∑REY and the sum of the 15 REY columns (ppm),0.0,expected 0
+Missing values in the columns used,0.0,expected 0
+Rocks (layer + number before the dash),26.0,26
+Rocks whose number AND layer match a sample in Table S1,26.0,supports the rock labels
+Zero values of Cd (probably below detection),47.0,Cd contrast is unreliable

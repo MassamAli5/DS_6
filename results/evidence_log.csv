@@ -1,0 +1,17 @@
+analysis,status,direction,result
+Primary within-rock contrast,planned,supports,"179 ppm [91, 268]"
+Seven estimators,planned,supports,166 to 197 ppm
+Rock LPL_KG5,known before,challenges,"-237 ppm, opposite sign"
+Leave one rock / layer out,planned,supports,159 to 214 ppm
+DAG check for the mechanism,planned,challenges,path open: mechanism not identified
+Signed-rank bound for hidden bias,planned,challenges,significance lost above gamma = 1.4
+Robustness value (spot regression),planned,supports,"0.52, but treats spots as independent"
+"Extreme-fill bounds, all 26 rocks",planned,challenges,14 to 269 ppm; wide version -45 to 305
+CaO negative control,planned,supports weakly,"pass, wide interval"
+EPMA total negative control,planned,supports weakly,"pass, wide interval"
+Al2O3 and P2O5 differ by grain type,unplanned,challenges,small difference in grain purity
+Rim minus core,planned,supports,"19 ppm [-83, 120]"
+Shuffled labels,planned,supports,p = 0.0002
+Uranium higher in oolites,planned,challenges the decision,6.2 ppm
+In-situ vs bulk ∑REY,exploratory,challenges the decision,rho = -0.05
+Prediction interval for a new rock,exploratory,challenges the decision,-153 to 512 ppm

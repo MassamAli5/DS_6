@@ -1,0 +1,11 @@
+quantity,value
+Constant bias that would remove the estimate (ppm),179.4
+Constant bias that would bring the interval to zero (ppm),90.5
+"Robustness value, estimate to zero",0.517
+"Robustness value, significance lost",0.398
+Largest gamma with worst-case one-sided p <= 0.025,1.4
+The same without rock LPL_KG5,2.7
+"All 26 rocks, extreme fill with rock means: low (ppm)",13.8
+"All 26 rocks, extreme fill with rock means: high (ppm)",269.1
+"All 26 rocks, extreme fill with single spots: low (ppm)",-44.8
+"All 26 rocks, extreme fill with single spots: high (ppm)",305.2

@@ -1,0 +1,6 @@
+variable,role,raw_difference,in_SD,low_SD,high_SD,rocks,verdict
+REY,outcome,179.373,1.178,0.595,1.762,13,-
+CaO,primary negative control,0.15,0.321,-0.305,0.948,13,pass
+Total,secondary negative control,0.343,0.348,-0.147,0.842,13,pass
+Al2O3,unplanned check,-0.067,-0.719,-1.403,-0.035,13,differs
+P2O5,unplanned check,0.25,0.422,0.01,0.833,13,differs

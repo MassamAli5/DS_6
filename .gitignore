@@ -1,0 +1,15 @@
+# Published workbook: redistribution permission pending
+data/raw/*.xlsx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*

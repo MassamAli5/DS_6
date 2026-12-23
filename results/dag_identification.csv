@@ -1,0 +1,6 @@
+adjusting for,"non-causal paths, grain type to ∑REY"
+nothing,open: confounded
+rock,open: confounded
+rock + position,open: confounded
+rock + position + formation environment (not measured),closed
+"the same, but using analysed spots only (the collider)",open: confounded

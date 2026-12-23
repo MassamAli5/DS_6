@@ -1,0 +1,5 @@
+claim,quantity,value,meaning
+Association,Pooled oolite minus pellet difference,197 ppm,Describes these 103 spots. Mixes rocks and layers.
+Prediction,"Error for an unseen rock, layer only",121 ppm,Reference
+Prediction,"Error for an unseen rock, layer + grain type",94 ppm,Grain type helps to guess ∑REY. This says nothing about why.
+Intervention,Within-rock contrast (section 4),see section 4,"Needs the estimand, DAG and assumptions of section 3."
