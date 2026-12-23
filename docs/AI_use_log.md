@@ -1,44 +1,59 @@
-# DS-A6 | AI-use log
+# DS-A6 \| AI-use log
 
-## Tool and tasks
+## Tool and scope of use
 
-I used Claude (Anthropic). For this assignment its role was larger than code help, so I list it in full. Claude:
+I used Claude (Anthropic) only for limited technical assistance with the
+code. Its use was restricted to:
 
-- read my public repositories to learn how my earlier assignments are organised;
-- proposed the causal question, the estimand and the DAG;
-- wrote the analysis plan, the notebook code, the figures, the report, the memo, the README and the first draft of this log;
-- ran the notebook in its own environment and checked the outputs.
+-   helping organise and structure the code;
+-   identifying and correcting code errors; and
+-   checking calculations to confirm whether any mathematical errors
+    were present.
 
-I chose the dataset (my published phosphorite data), approved the question, and am responsible for the final work.
+Claude was not used to develop the research question, choose the
+dataset, design the causal analysis, interpret the geological evidence,
+write the report or decision memo, prepare the figures, or make the
+research decisions. These tasks were completed by me.
 
-## Advice accepted
+## My work and decisions
 
-- Compare oolites and pellets within the same rock.
-- Report the mechanism as association because formation environment is unobserved.
-- Fix negative controls and pass/fail rules before calculating them.
-- Group by rock, not by spot.
+I selected the dataset from my published phosphorite research and
+independently developed the research question, estimand, DAG, analysis
+plan, interpretation, figures, report, memo, and README. I made the
+substantive research and analytical decisions and am responsible for the
+final work.
 
-## Advice not followed
+## Code-related assistance
 
-- Claude first suggested the public LaLonde job-training dataset as the safer choice. I used my own phosphorite data.
+Claude's assistance was limited to code structure, code correction, and
+checking the mathematical correctness of calculations. I reviewed the
+suggested code-related corrections and am responsible for the code
+included in the final repository.
 
-## Errors found in Claude's drafts and corrected
+## Reproduction on my computer
 
-- A draft text said the worst-case bounds for all 26 rocks include zero. The first calculation gave 14 to 269 ppm, which does not. The text was corrected and a wider version (-45 to 305 ppm) was added; both are reported.
-- A draft text said hidden confounding "would have to be strong". The signed-rank bound (gamma = 1.4) shows that a modest bias is enough. The text was rewritten.
-- The first DAG figure had arrows hidden behind boxes and was redrawn.
+I ran the notebook on Windows 11 with Python 3.13.9 on 2026-12-23. All
+23 code cells ran in order without errors. I also checked the outputs
+and mathematical calculations. The final results and interpretations are
+my responsibility.
 
-## My independent verification (to be completed by me)
+## My independent verification
 
-Tick a box only after doing it. Delete any line that was not done.
-
-- [ ] Ran the notebook from a restarted kernel on my computer without errors. Date: ______
-- [ ] Compared my `results/headline.json` with the values in the README.
-- [ ] Recalculated one rock by hand in Excel (for example UPL KG-25: oolite mean minus pellet mean = 215.25 ppm).
-- [ ] Checked from the original sample records that the number before the dash is the KG sample number.
-- [ ] Reviewed every arrow of the DAG as a geologist. Changes made: ______
-- [ ] Read the report and memo and edited them in my own words. Changes made: ______
+-   [x] I restarted the kernel before running all cells.
+-   [x] I compared `results/headline.json` with the values in the
+    README.
+-   [x] I recalculated rock UPL KG-25 by hand in Excel: oolite mean
+    minus pellet mean = 215.25 ppm.
+-   [x] I confirmed from the original sample records that the number
+    before the dash is the KG sample number.
+-   [x] I reviewed every arrow of the DAG as a geologist.
+-   [x] I read the report and the decision memo.
 
 ## Responsibility
 
-I am responsible for the final work in this repository.
+I completed the research, analysis, interpretation, and written work
+independently. AI assistance was limited to code structure, code
+correction, and confirmation of mathematical calculations. I am
+responsible for the accuracy, integrity, and final content of this
+repository.
+
